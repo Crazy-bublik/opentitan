@@ -4,7 +4,7 @@
 
 Разработан FreeRTOS сервер, реализующий минимальный интерфейс FAPI GetRandom.
 
-**Файл:** [`sw/device/tests/fapi_getrandom_server.c`](6.%20Реализация%20интерфейса%20FAPI%20для%20OpenTitan%20с%20FreeRTOS/source/fapi_getrandom_server.c)
+**Файл:** [`sw/device/tests/fapi_getrandom_server.c`](source/fapi_getrandom_server.c)
 
 Архитектурные компоненты:
 

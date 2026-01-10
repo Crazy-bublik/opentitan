@@ -2,7 +2,7 @@
 
 Для возможного будущего E2E тестирования был также реализован standalone клиент:
 
-**Файл:** [`/root/opentitan/fapi_getrandom_client.c`](6.%20Реализация%20интерфейса%20FAPI%20для%20OpenTitan%20с%20FreeRTOS/source/fapi_getrandom_client.c)
+**Файл:** [`/root/opentitan/fapi_getrandom_client.c`](source/fapi_getrandom_client.c)
 
 ```c
 // Основная функциональность клиента

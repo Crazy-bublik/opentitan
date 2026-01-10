@@ -4,7 +4,7 @@
 
 Для верификации минимального интерфейса FAPI GetRandom был разработан comprehensive тестовый фреймворк.
 
-**Файл:** [`sw/device/tests/fapi_getrandom_server_test.c`](6.%20Реализация%20интерфейса%20FAPI%20для%20OpenTitan%20с%20FreeRTOS/source/fapi_getrandom_server_test.c)
+**Файл:** [`sw/device/tests/fapi_getrandom_server_test.c`](source/fapi_getrandom_server_test.c)
 
 **Ключевая идея:** Извлечь и протестировать ядро серверной логики - функцию обработки FAPI запросов.
 

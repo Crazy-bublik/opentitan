@@ -111,10 +111,18 @@ Bazel собирает тестовый ROM и OTP-образы, после че
 
 ### 7. Запуск Zephyr на OpenTitan
 
+Указываем путь до верилятора:
+
+```bash
+export VERILATOR_BIN=bazel-bin/hw/build.verilator_real/lowrisc_dv_top_earlgrey_chip_verilator_sim_0.1/sim_verilator/Vchip_sim_tb
+```
+
+Если его нет в opentitan/bazel-bin/.. - его нужно билдить снова (см. пункт 2: Подготовка рабочего окружения)
+
 Запускаем Zephyr при помощи команды:
 
 ```bash
-"$VERILATOR_BIN" --verbose-mem-load --meminit=rom0,"$ROM_VMEM" --meminit=otp,"$OTP_CMEM" --meminit=flash0,"$ZEPHYR_ELF"
+"$VERILATOR_BIN" --verbose-mem-load --meminit=rom0,"$ROM_VMEM" --meminit=otp,"$OTP_VMEM" --meminit=flash0,"$ZEPHYR_ELF"
 ```
 
 ![alt text](img/image_12.png)
@@ -122,5 +130,3 @@ Bazel собирает тестовый ROM и OTP-образы, после че
 И на этом моменте все зависает. При детальном анализе `trace_core_00000000.log` делаем следующий вывод: ROM отрабатывает, прыгает по адресу `0x20000400` в Zephyr, а дальше Zephyr попадает в какую-то вечную петлю и уже ничего не печатает.
 
 Исправить эту проблему на данный момент не удалось. Поэтому было принято решение протестировать запуск Zephyr уже не локально, а на контейнере.
-
-

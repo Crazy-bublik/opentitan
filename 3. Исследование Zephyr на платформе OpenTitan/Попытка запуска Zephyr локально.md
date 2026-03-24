@@ -63,7 +63,7 @@ west zephyr-export
 Пробуем скачать архив с актуальной версией `Zephyr SDK` при помощи команды:
 
 ```bash
-wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.17.0/zephyr-sdk-0.17.0_linux-x86_64.tar.xz
+wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v1.0.0/zephyr-sdk-1.0.0_linux-x86_64_minimal.tar.xz
 ```
 
 ![alt text](img/image_7.png)
@@ -71,8 +71,8 @@ wget https://github.com/zephyrproject-rtos/sdk-ng/releases/download/v0.17.0/zeph
 Распаковываем архив, переходим в папку и запускаем скрипт-установщик:
 
 ```bash
-tar xf zephyr-sdk-0.17.0_linux-x86_64.tar.xz
-cd zephyr-sdk-0.17.0/
+tar xf zephyr-sdk-1.0.0_linux-x86_64_minimal.tar.xz
+cd zephyr-sdk-1.0.0/
 ./setup.sh
 ```
 
